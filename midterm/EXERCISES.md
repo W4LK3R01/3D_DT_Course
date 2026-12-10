@@ -30,8 +30,9 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Exercise A1 result_PNG](midterm/figures/track-a/R_34FN2.png)
-![Exercise_A1_result_OBJ](midterm/figuers/track-a/Untitled.obj)
+![Exercise A1 heightmap](figures/track-a/R_34FN2.png)
+
+[Exercise A1 buildings (OBJ)](figures/track-a/Untitled.obj)
 
 **Reflection**
 
