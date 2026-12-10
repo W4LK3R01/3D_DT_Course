@@ -30,18 +30,18 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Exercise A1 result](figures/track-a/a1_result.png)
-
-_Optional: link to an output file or online result._
+![Exercise A1 result](figures/track-a/RF_34FN2.png)
+![Exercise_A1_result](figuers/track-a/Untitled.obj)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I built a 3D model of the University of Twente campus, based on the AHN3 surface model. I put it in TerreSculptor first, changed dimensions, inverted it, cropped it to the campus, lowered the height scale, resampled it to UE and exported it.
+  For the second part, i took two tiles from 3DBAG as OBJ, imported them to Blender, joined them, moved them to origin, aligned them north, separated the buildings by loose parts and then exported the result as one singular OBJ.  
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  Only problem I encountered was differentiating between the edit mode and object mode in Blender and messed up the scene initially, but I restarted the last part of the exercise and did it correctly.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  I believe this will be very useful for my final since it gives me a starting point and a good idea of the workflow, finding the terrain, using Blender, etc.
 
 ### Exercise A2: _name of the exercise_
 
