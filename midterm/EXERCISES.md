@@ -81,6 +81,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 **Result**
 
 ![Exercise 4 result](figures/track-a/road_network.blend)
+![Exercise 4 result](figures/track-a/exercise4_road_network.fbx)
 
 **Reflection**
 
@@ -91,22 +92,20 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   This one was as useful as exercise 3, since it really taught me how i can make the roads on my digital twin city.
 
-### Exercise A5: _name of the exercise_
+### Exercise A5: Twinmotion
 
 **Result**
 
-![Exercise A5 result](figures/track-a/a5_result.png)
-
-_Optional: link to an output file or online result._
+![Exercise 5 result](figures/track-a/exercise5.mp4)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I put everything from the past exercises in Twinmotion: the terrain heightmap, the road network, the campus buildings and my building in. I lined everything with the real campus, changed materials on the buildings and roads, dug and smoothed the terrain for my building and added water.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  Biggest problem i had was aligning the roads and the building with the heightmap since they were not scaled or proportioned properly, so i had to change a couple settings for rotation, size, height, among other things. Then, i deleted the initial map the project created so i didn't have something to change to water, i went to Blender, created a new plane mesh, saved and imported it into Twinmotion, then changed it whole to water.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  This one was the most fun but also the most annoying, i think that if it was explained a bit more clearly it would've been easier. But i think this was one was the most useful since i actually built a "city" out of all the data and pieces i created in the past exercises
 
 ---
 
