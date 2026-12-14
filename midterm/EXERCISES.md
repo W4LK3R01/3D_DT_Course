@@ -61,20 +61,18 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   I think this helps me since if i want to make a digital twin, it teaches me how to find it on the map, how to play a random building i would build and also export it to blender.
 
-### Exercise A3: _name of the exercise_
+### Exercise A3: Creating a 3D building in Blender
 
 **Result**
 
-![Exercise A3 result](figures/track-a/a3_result.png)
-
-_Optional: link to an output file or online result._
+![Exercise 3 result](figures/track-a/exercise2+3.blend)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I learned how to do basic modelling in Blender through inset, extrude, loop cuts and bevel by practicing them on the initial cube. Then, i used the plot from exercise 2 to create a campus building, i made it similar to Carre but i tried giving it a castle-like design, i added windows, red patterns around it, blue windows and two entrances. i changed its materials and checked if all the faces are in the same direction
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  Blender was crashing everytime i tried changing the material on the building, and i had to change my GPU backend from Vulkan to OpenGL, which fixed it. I also had issues with the face orientation since i learned that newer blender versions only show wrong faces in red, and i chose my material to be red as well, however, i solved it quickly with Solid view.
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
