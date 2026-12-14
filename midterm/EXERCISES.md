@@ -26,7 +26,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ## Track A – no programming
 
-### Exercise A1: _name of the exercise_
+### Exercise A1: Visualising existing data
 
 **Result**
 
@@ -42,24 +42,24 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **What did you struggle with, and how did you solve it?**
   Only problem I encountered was differentiating between the edit mode and object mode in Blender and messed up the scene initially, but I restarted the last part of the exercise and did it correctly.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  I believe this will be very useful for my final since it gives me a starting point and a good idea of the workflow, finding the terrain, using Blender, etc.
+  I believe this will be very useful for my final since it gives me a starting point and a good idea of the workflow, finding the terrain, using Blender, 
 
-### Exercise A2: _name of the exercise_
+### Exercise A2: QGIS in Blender
 
 **Result**
 
-![Exercise A2 result](figures/track-a/a2_result.png)
-
-_Optional: link to an output file or online result._
+![Exercise A1 heightmap](figures/track-a/exercise2+3.blend)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I made a building in QGIS on the UT campus, creating a "Buffer" and a "Difference" for the water pond in the middle of the building, which i connected to a nearby river. Then, I exported the layers to Blender with an extra addon GIS, then i turned them into a 3D model plot with the campus map reference under it.
+
+  Note: I had written this file after I finished all exercises, and since exercises 2 and 3 mix their results and plots, I did not save the initial plot from exercise 2 and I only have the building from exercise 3. I deeply apologise for this and I hope that this proves that I did do exercise 2.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  I struggled a bit with the water plot initially since I did not exactly understand how i was supposed to represent it, and also i forgot to save the layer itself, and whenever I imported it in Blender, it never showed up. After i fixed it and saved the difference, my the campus reference did not show since it was visible only from top view by default.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  I think this helps me since if i want to make a digital twin, it teaches me how to find it on the map, how to play a random building i would build and also export it to blender.
 
 ### Exercise A3: _name of the exercise_
 
