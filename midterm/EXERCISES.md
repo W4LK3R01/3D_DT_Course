@@ -57,7 +57,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
   Note: I had written this file after I finished all exercises, and since exercises 2 and 3 mix their results and plots, I did not save the initial plot from exercise 2 and I only have the building from exercise 3. I deeply apologise for this and I hope that this proves that I did do exercise 2.
 - **What did you struggle with, and how did you solve it?**
-  I struggled a bit with the water plot initially since I did not exactly understand how i was supposed to represent it, and also i forgot to save the layer itself, and whenever I imported it in Blender, it never showed up. After i fixed it and saved the difference, my the campus reference did not show since it was visible only from top view by default.
+  I struggled a bit with the water plot initially since I did not exactly understand how i was supposed to represent it, and also i forgot to save the layer itself, and whenever I imported it in Blender, it never showed up. After i fixed it and saved the difference, my campus reference did not show since it was visible only from top view by default so i had to tweak the settings a bit as well.
 - **How useful is it for your own digital twin? Will you use it in your final?**
   I think this helps me since if i want to make a digital twin, it teaches me how to find it on the map, how to play a random building i would build and also export it to blender.
 
@@ -72,26 +72,24 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **What did you do?**
   I learned how to do basic modelling in Blender through inset, extrude, loop cuts and bevel by practicing them on the initial cube. Then, i used the plot from exercise 2 to create a campus building, i made it similar to Carre but i tried giving it a castle-like design, i added windows, red patterns around it, blue windows and two entrances. i changed its materials and checked if all the faces are in the same direction
 - **What did you struggle with, and how did you solve it?**
-  Blender was crashing everytime i tried changing the material on the building, and i had to change my GPU backend from Vulkan to OpenGL, which fixed it. I also had issues with the face orientation since i learned that newer blender versions only show wrong faces in red, and i chose my material to be red as well, however, i solved it quickly with Solid view.
+  Blender was crashing everytime i tried changing the material on the building, and i had to change my GPU backend from Vulkan to OpenGL, which fixed it. I also had issues with the face orientation since i learned that newer blender versions only show wrong faces in red, and i chose my material to be red as well, however, i solved it quickly with solid view.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  I think this was probably one of the most important ones since it straight up taught me how to model and create things, especially since everything started from the plot in QGIS which i thought was very very interesting. Being able to play around with the buildings or the cube initially was a very interesting experience and very fun.
 
-### Exercise A4: _name of the exercise_
+### Exercise A4: Creating a 3D road network from OSM data
 
 **Result**
 
-![Exercise A4 result](figures/track-a/a4_result.png)
-
-_Optional: link to an output file or online result._
+![Exercise 4 result](figures/track-a/road_network.blend)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  I downloaded an OpenStreetMap representation of the campus and built the parking areas and the road network based on it. Then i clipped the roads and buffered them with a width of 2 based on their type of roads or speed limits, like bikeways, 30s, 60s, or two ways. I imported the files into Blender, gave the roads thickness, unwrapped them and exported them as FBX.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  When i first tried selecting features by expression, i was very confused because i thought nothing was happening, but they just had the same colour as my layer, the counter at the bottom left was very helpful.
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  This one was as useful as exercise 3, since it really taught me how i can make the roads on my digital twin city.
 
 ### Exercise A5: _name of the exercise_
 
