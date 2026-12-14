@@ -30,9 +30,9 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Exercise A1 heightmap](figures/track-a/R_34FN2.png)
+![Exercise 1 heightmap](figures/track-a/R_34FN2.png)
 
-[Exercise A1 buildings (OBJ)](figures/track-a/Untitled.obj)
+[Exercise 1 buildings (OBJ)](figures/track-a/Untitled.obj)
 
 **Reflection**
 
@@ -48,7 +48,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Exercise A1 heightmap](figures/track-a/exercise2+3.blend)
+![Exercise 2 Building Plot](figures/track-a/exercise2+3.blend)
 
 **Reflection**
 
