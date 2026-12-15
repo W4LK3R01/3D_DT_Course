@@ -68,10 +68,12 @@ Add one row for each stakeholder.
 | --- | --- | --- | --- | --- | --- |
 | Ambulance Oost planner | The person who plans ambulance posts and stanby positions in Twente | Not being surprised by coverage dropping below the norm and having evidence for where to put standby vehicles | Up-to-date coverage, results per address, the option to test scenarios, and assumptions that are clearly shown | Medium, since they use maps every day but are not GIS analysts | High, because they know the norms, the fleet, and the area very well |
 | Control room shift leader (Meldkamer Oost-Nederland | Dispatches ambulances and moves free vehicles to fill gaps | Seeing straight away which part of the city is uncovered| One simple and fast screen, without any analysis steps | Low to medium, as they mostly use operational map tools | High, because they work with the norm every shift |
+| Municipality of Enschede, roadworks coordinator | Approves road closures without putting emergency access at risk | The impact of a planned closure before approving it, and data they can open in their own GIS | High, since they work with GIS on a daily basis | Low, as they usually do not know the ambulance norms in detail |
+| Residents and local council | The people who depend on the ambulance service | Reassurance and more transparency | A simple public map with aggregated coverage only, never individual incidents | Low, as they are the general public | Low, they mostly know the "15 minutes" from the news |
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
-_Note_: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
+Users mainly want to see where coverage is too low and how many people are affected, compared with the norms. They also want to know what changed (closures versus a normal day), when (rush hour) and which buildings are a problem because of their height. Finally, they need a before/after comparison that proves an action helps, and visible assumptions, otherwise I doubt a planner would trus the results
 
 _Your answer here._
 
@@ -81,9 +83,12 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 
 | Indicator name | Description | Unit of measurement | Frequency |
 | --- | --- | --- | --- |
-| _Example: Shaded sidewalks_ | _Sidewalk in shade at 15:00, measured with a 3D GIS shadow analysis._ | _% of sidewalk length_ | _Monthly_ |
-| _Indicator 1_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Indicator 2_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| Drive-time coverage | Share of residents (CBS 100m grid) that can be reached within 12 min of driving from the nearest post, calculated with pgRouting. The target is at least 97% | % of residents | Every 10 min (live), plus a daily report |
+| Coverage lost to closures | Residents and addresses that move from within 12 min to beyond 12 min because of NDW closures, compared with baseline without closures | Number of residents and addresses | Every 10 min, and once for each roadworks permit |
+| Vertical access time | 1min for parking, plus walking to the entrance, plus number of storeys x time per storey. I estimate storeys as (3DBAG roof height - ground height) / 3m | Minutes per building | Once per 3DBAG release (yearly) |
+| Addresses beyond 15 min | Addresses where 3 min dispatch + drive time + vertical access time is more than 15 min | Number and % of addresses | Every 10 min, plus a daily summary |
+| Hours below norm | Numbers of hours per day in which indicator 1 is below 97%, using hourly speed factors from NDW | Hours per day | Daily, reviewed weekly |
+| Post -> Patient -> Hospital | Share of residents for whom the trip from post to address and then on to MST takes 45 min or less | % of residents | Monthly, and for every scenario |
 
 Add as many indicators as you need.
 
