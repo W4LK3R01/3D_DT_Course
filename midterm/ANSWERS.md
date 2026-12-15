@@ -35,15 +35,30 @@
 
 ### 1.1 Your study case
 
-**Study case:** _Your answer here._
+**Study case:** 
+An ambulance response digital twin for the municipality of Enschede. I include a 10 km buffer in the road network, because some posts service Enschede are outside the city (Hengelo, Haaksbergen).
+
+I chose Enschede because response times can change a lot over a short distance here. There is a dense centre with multi-story flats, but also rural villages such as Boekelo and Usselo. In addition, there is only one emergency department, the Medisch Spectrum Twente (MST), and just a few posts nearby, so I expect that even one road closure could leave part of the city outside the norm.
+
 
 **What is your Digital Twin goal?**
 
-_Your answer here._
+The goal of my digital twin is to show which addresses in Enschede are at risk of missing the 15-minute ambulance response norm, and both right now and for the coming days, and which action could bring them back within the norm.
+
+In the Netherlands, an ambulance has to arrive within 15 minutes for at least 95% of life-threatening (A1) calls. These 15 minutes are roughly split into 2 minutes of triage at the control roo, 1 minute to leave the post and 12 minute of driving. Posts are planned so that 97% of residents are within 12 minutes fo driving. However, this planning uses static yearly models, which miss two things that my twin focuses on:
+**The city as it is today**: roadworks, closure and rush hour change drive times every day.
+The vertical “last metre”: the 15 minutes stop at the address, but reaching a patient on the 15th floor takes extra minutes. This is why I would need a 3D city model, since a 2D drive-time map cannot show it.
+
 
 **What questions can your Digital Twin answer?**
 
-- _Your answer here._
+1. Which addresses can currently be reached within 12 minutes of driving and what share of residents is that compared with the 97% norm?
+2. How many residents lose coverage because of current and planned road closures and where do they live?
+3. Which building have a long last-metre time because of their height?
+4. Which addresses exceed 15 minutes in total once dispatch, driving and the last metre are added together?
+5. At which hours of the day does coverage drop below the norm?
+6. How much would coverage improve if a standby ambulance were placed at a certain location or if a closure were moved to the night?
+
 
 **Who are your target audience and stakeholders?**
 
