@@ -66,7 +66,7 @@ Add one row for each stakeholder.
 
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
 | --- | --- | --- | --- | --- | --- |
-| _Name_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Level and short reason_ | _Level and short reason_ |
+| Ambulance Oost planner | The person who plans ambulance posts and stanby positions in Twente | Not being surprised by coverage dropping below the norm and having evidence for where to put standby vehicles | Up-to-date coverage, results per address, the option to test scenarios, and assumptions that are clearly shown | Medium, since they use maps every day but are not GIS analysts | High, because they know the norms, the fleet, and the area very well |
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
