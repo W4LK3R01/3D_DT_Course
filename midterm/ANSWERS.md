@@ -110,7 +110,7 @@ Scenarios are compared by the change in indicators 1 and 4.
 
 ### 3.1 How can the data interact with each other?
 
-![Architecture and data interactions](figures/architecture.png)
+![Architecture and data interactions](figures/track-a/architecture.png)
 *Figure 1 – Architecture (orange = live data).*
 
 Where possible, I link datasets through shared identifiers, and otherwise through spatial joins. 3DBAG and BAG share the BAG building ID, so storeys and number of addresses can be combined per building. Each address is snapped to the nearest road node, and the residents of each CBS cell are divided over its addresses. Speed limits and NDW closures are matched spatially to the OSM edges.
@@ -123,7 +123,7 @@ First, I load everything into PostGIS and build a pgRouting graph, with edge cos
 
 ### 3.3 Flowchart
 
-![Flowchart of the Digital Twin](figures/methodology_flowchart.png)
+![Flowchart of the Digital Twin](figures/track-a/methodology_flowchart.png)
 *Figure 2 – Workflow.*
 
 ### 3.4 Methods and tools
@@ -147,7 +147,7 @@ Core: drive-time indicators, one closure scenario, the Features service and the 
 
 ### 4.1 UI mockup
 
-![UI mockup of the Digital Twin](figures/ui_mockup.png)
+![UI mockup of the Digital Twin](figures/track-a/ui_mockup.png)
 *Figure 3 – Planner view (placeholder values).*
 
 ### 4.2 User interaction and expected outcomes
