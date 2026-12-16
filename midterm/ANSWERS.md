@@ -110,34 +110,42 @@ Explain which data you need, whether it is available, and whether it is open sou
 | Historical traffic speeds | Hourly speed factors | Partly | Public information | NDW Dexter, https://docs.ndw.nu | One-time download |
 | Ambulance posts and hospital | Start and end points of the routes | Partly | Public information | Ambulance Oost, MST, OSM | Digitise them myself |
 | Live ambulance positions and incident data | Vehicle availability and validation | No | Confidential | Ambulance Oost/control room | Not used. Instead i assume the nearest post has a free vehicle and check plausibility against published RIVM/AZN figures. I will not scrape P2000 messages because of privacy |
-| Time per storey | Vehicle access model | - | - | I will assume a value and run a sensitivity analysis (15/30/45s) |
-
-Add as many datasets as you need.
+| Time per storey | Vehicle access model | No | - | - | I will assume a value and run a sensitivity analysis (15/30/45s) |
 
 ## 3. Process and Analysis
 
 ### 3.1 How can the data interact with each other?
 
-_Your answer here._
+Architecture and data interactions
+
+Where possible, I link datasets through shared identifiers, and otherwise through spatial joins. 3DBAG and BAG share the BAG building ID, so storeys and number of addresses can be combined per building. Each address is snapped to the nearest road node, and the residents of each CBS cell are divided over its addresses. Speed limits and NDW closures are matched spatially to the OSM edges.
+
+The data also interacts over time: a new closure changes edge costs, then drive times, then the indicators and finally the building colours in 3D.
 
 ### 3.2 How can you process the data?
 
-_Your answer here._
+First, I load everything into PostGIS and build a pgRouting graph, with edge cost = length/(maximum speed x a factor per road class). Then I estimate storeys from 3DBAG, calculate drive times from all posts to every address and grid cell and add dispatch and last-metre time. Every 10 minutes the NDW closures are applied and only the affected areas are recalculated. Finally, the results are published as OGC API - Features and 3D Tiles, with scenarios through OGC API - Processes (see Figures 2). 
 
 ### 3.3 Flowchart
 
-Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
+Methodology flowchart
 
-<!-- Uncomment and update this line to show your image:
 ![Flowchart of the Digital Twin](figures/flowchart.png)
--->
 
 ### 3.4 Methods and tools
 
+I did the Track A exercises, but I chose a coded workflow, mainly because the live NDW link and the services I provide need it.
+
 | Step | Method | Tool | Why this choice? |
 | --- | --- | --- | --- |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-
+| Data Access | OGC API queries and downloads | Python, GDAL (QuickOSM for quick checks) | PDOK offers OGC APIs and scripts make the process repeatable |
+| City-wide 3D buildings | LoD1.3 heights converted to storeys | 3DBAG, cijo | For my question only the building height matters, not the roof shape LoD1.3 also keeps the scene light, so in this case a higher LoD is not automatically better |
+| Detailed model and video | Modelling one high-rise in detail (entrance, stairs, lift) and rendering flythrough | Blender, Twinmotion | I used both in the Track A exercises. they are great for one detailed model and a video, but not for thousands of georeferenced buildings, so that a part is done in python |
+| Storage | Spatial database | PostGIS | One central database for everything, and simpler than 3DCityDB since i only need footprints, heights and few attributes |
+| Routing | Multi-source Dijkstra | pgRouting | Routing runs directly next to the data and unlike ArcGIS Network Analyst it does not need a license |
+| Live data | Parsing DATEX II and matching it to road edges | Python, cron | NDW publishes these feeds as open data |
+| Services | OGC API - Features and Processes | pygeoapi | Open standards with OpenAPI documentation, so other GIS software, dashboards or even AI agents can use them |
+| Visualisation | 3D Tiles with data-driven styling | pg2b3dm, CelsiumJS | Open source and runs in the browser. Compared to Unity, it also handles geospatial standards much better |
 ## 4. Insights
 
 ### 4.1 UI mockup
@@ -152,8 +160,10 @@ Create the mockup by hand, in Figma or with a similar tool, and save an image in
 
 **How does the user interact with the Digital Twin?**
 
-_Your answer here._
+The planner opens a web page, so nothing needs to be installed. Buildings are coloured green (<= 12 min), amber (12-15 min) or red (> 15 min), and a side panel compares the indicators with their norms. Clicking a building shows its storeys, addresses, drive time and last-metre time, so the planner can see whether the problem is the road or the building. With the time slider they can look at rush hours and in the scenario panel they can place a standby point or draw a closure and compare the result before and after. Because the services are open standards, the municipality can also load them in QGIS.
 
 **What are the expected outcomes?**
 
-_Your answer here._
+I expect the twin to give the planner an early warning when coverage drops, with evidence for where a standby vehicle would help. The municipality can check emergency access before approving roadworks, for example moving work to the night. The twin also makes the vertical dimension visible, with a list of tall buildings where the total response exceeds 15 minutes even though the drive is fine.
+
+However, the results are estimated based on assumed speeds and time per storey, and they assume the nearest post always has a free vehicle. The twin should therefore support the official planning model, not replace them.  
