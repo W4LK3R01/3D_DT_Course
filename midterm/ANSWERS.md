@@ -90,7 +90,7 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 | Hours below norm | Numbers of hours per day in which indicator 1 is below 97%, using hourly speed factors from NDW | Hours per day | Daily, reviewed weekly |
 | Post -> Patient -> Hospital | Share of residents for whom the trip from post to address and then on to MST takes 45 min or less | % of residents | Monthly, and for every scenario |
 
-Add as many indicators as you need.
+Scenarios are compared by the change in indicators 1 and 4.
 
 ## 2. Collection and Interactions
 
@@ -100,7 +100,17 @@ Explain which data you need, whether it is available, and whether it is open sou
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
-| _Dataset_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| 3D buildings (3DBAG LoD1.3) | Building height to estimate storeys, and the 3D view | Yes | Open (CC BY 4.0; credit "© 3DBAG by tudelft3d and 3DGI") | https://3dbag.nl | Download the tiles as CityJSON/GeoPackage and process them with cjio |
+| Addresses and building use (BAG) | Number of addresses per building | Yes | Open (public domain) | https://api.pdok.nl/kadaster/bag/ogc/v2 | OCG API Features with a bounding box |
+| Population (CBS 100m grid) | Residents per grid cell | Yes | Open (CC by 4.0) | https://api.pdok.nl/kadaster/bag/ogc/v2 | OGC API Features |
+| Municipal boundary | Defines the study area | Yes | Open (CC by 4.0) | https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1 |  OCG API Features |
+| Road Network | Routable graph | Yes | Open (ODbL, share-alike) | OpenStreetMap, https://download.geofabrik.de | Import with osm2pgrouting |
+| Maximum speeds | To fill in missing OSM speeds | Yes | Open (CC0) | Rijkswaterstaat road attributes, https://data.overheid.nl | CSV download and spatial matching |
+| Closures and roadworks | Live state of the road network | Yes | Open (NDW terms of use) | NDW, https://opendata.ndw.nu (Melvin) | Read the DATEX II feed every 10 min |
+| Historical traffic speeds | Hourly speed factors | Partly | Public information | NDW Dexter, https://docs.ndw.nu | One-time download |
+| Ambulance posts and hospital | Start and end points of the routes | Partly | Public information | Ambulance Oost, MST, OSM | Digitise them myself |
+| Live ambulance positions and incident data | Vehicle availability and validation | No | Confidential | Ambulance Oost/control room | Not used. Instead i assume the nearest post has a free vehicle and check plausibility against published RIVM/AZN figures. I will not scrape P2000 messages because of privacy |
+| Time per storey | Vehicle access model | - | - | I will assume a value and run a sensitivity analysis (15/30/45s) |
 
 Add as many datasets as you need.
 
