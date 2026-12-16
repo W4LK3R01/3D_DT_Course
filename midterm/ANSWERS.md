@@ -1,35 +1,37 @@
 # Midterm Assignment – Answer Sheet
 
-**Student name:** _your name_
-**Date:** _submission date_
+**Student name:** Robert-Andrei Gaibar
+**Date:** 16th December 2026
 
 ## Preparation: existing Digital Twins
 
-### Example 1: _name of the Digital Twin_
+### Example 1: Digital Twin Rotterdam (Rotterdam 3D/ Open Urban Platform)
 
-**Link for access:** _URL_
-
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
-
-### Example 2: _name of the Digital Twin_
-
-**Link for access:** _URL_
+**Link for access:** [_URL_](https://www.rotterdam.nl/werken-leren/3d/)
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+| What is the goal of the Digital Twin? | To make urban planning and management more efficient, and to act as a shared platform where the city, companies and residents can connect their applications using open standards |
+| What questions can it answer? | For example: what does a building and its surrounding look like in 3D, where are trees, cables and underground containers, and, for the emergency services, which risks are near a building (such as moored cruise ships) |
+| What is positive? | The 3D city model is open data, it is meant to support many city departments, and the Veiligheisdregio is a real partner. This shows that emergency services can benefit from a twin. |
+| What would you have done differently? | Most of the emergency functions are not public, so as an outside it is hard to see what their twin actually does. I would also publish clear indicators and standard service endpoints. |
+| Who are the target audience and stakeholders? | The municipality, the Veiligheisdregio, companies (e.g. BMW, Woomstad Rotterdam), researchers and residents |
+| How are outcomes measured? | I could not find published indicators. The value is mostly described through use cases, which is something I want to do better in my own twin. |
+
+### Example 2: Virtual Berlin (3D city model of Berlin)
+
+**Link for access:** [_URL_](https://www.virtual-berlin.de)
+
+| Question | Answer |
+| --- | --- |
+| What is the goal of the Digital Twin? | To present Berlin as a business location in 3D, and to offer the city model as open data for planning, research and companies. |
+| What questions can it answer? | What a location and its surroundings look like, where planned projects are, and, though the Solar Atlas, how suitable each roof is for solar panels and how much energy it could produce. |
+| What is positive? | It covers the whole (more than 550,000 buildings in CityGML), it is free to download, and the solar layer shows how a 3D model can answer a concrete question per building. |
+| What would you have done differently? | It feels mostly static and focused on visualisation and marketing. I would add dynamic data and design it around one specific user decision. |
+| Who are the target audience and stakeholders? | Investors and companies, the Senate administration, planners, researchers and homeowners (for solar potential). |
+| How are outcomes measured? | The solar layer gives a measurable value per roof (suitability and potential yield), but I found no indicators for the platform as a whole. |
+
+What I take from these examples: both are strong 3D models, but neither clearly shows how its outcomes are measured. For my own twin I therefore start from one user question and define indicators first.
 
 ## 1. Decision Making
 
